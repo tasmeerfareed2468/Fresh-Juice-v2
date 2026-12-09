@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshJuice Bar — 100% Fresh Fruit Juice &amp; Smoothies</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <!-- Same Header Start -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+                <img src="assets/images/removelogo.png" alt="Fresh Juice Logo" width="42" height="42">
+                <span>Fresh<span style="color:#ff9f1c;">Juice</span></span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-2">
+                        <button class="btn btn-warning rounded-pill px-3 fw-semibold position-relative" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer" aria-controls="cartDrawer">
+                            <i class="fa-solid fa-bag-shopping me-1"></i> Cart
+                            <span id="cartCount" class="badge rounded-pill bg-dark text-white ms-1 cart-badge">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Same Header End -->
+
+    <!-- Center Content: Home Start -->
+    <main>
+        <section class="hero-section" id="Home">
+            <div class="container">
+                <div class="row align-items-center gy-4">
+                    <div class="col-lg-6">
+                        <h1 class="fresh">
+                            100% Fresh Fruit <span class="daily">Juice &amp; Smoothies Daily</span>
+                        </h1>
+                        <p class="heropara">
+                            Experience the ultimate refresh with the best cold-pressed juices in town. Made from 100% organic fruits and vegetables, our drinks are perfect for daily health, immunity boosting, and natural weight loss detox. No sugar, no preservatives!
+                        </p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="products.html" class="btn hero-btn">Order Fresh Juice</a>
+                            <a href="about.html" class="btn learn-btn">Our Story</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 text-center hero-image-div">
+                       <div class="col-lg-6 text-center hero-image-div">
+    <img src="assets/images/banana-protein.webp" alt="Fresh Cold-Pressed Orange Juice" class="img-fluid hero-fruit-img">
+</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="feature-card">
+                            <div class="icon green"><i class="fa-solid fa-leaf"></i></div>
+                            <h3>100% Organic Fruit</h3>
+                            <p>Sourced fresh from trusted farms with zero artificial flavors or added refined sugar.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="feature-card">
+                            <div class="icon blue"><i class="fa-solid fa-droplet"></i></div>
+                            <h3>Cold-Pressed Daily</h3>
+                            <p>Pressed slowly to lock in natural vitamins, enzymes, and vibrant fruit nutrition.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="feature-card">
+                            <div class="icon pink"><i class="fa-solid fa-bolt"></i></div>
+                            <h3>Fast Chilled Delivery</h3>
+                            <p>Delivered fresh and chilled to keep every sip crisp, energizing, and refreshing.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <section class="py-5">
+            <div class="container">
+                <div class="section-title">
+                    <h2 class="signature display-6">Signature Picks</h2>
+                    <p>Handcrafted daily blends loved by our regular juice and smoothie fans.</p>
+                </div>
+
+                <div class="row g-4">
+    <!-- Card 1: Mango Passion -->
+    <div class="col-md-4">
+        <div class="juice-card unique-juice-card card-mango">
+            <div class="juice-img-wrap">
+                <span class="juice-tag"><i class="fa-solid fa-fire-flame-curved text-warning"></i> Best Seller</span>
+                <img src="assets/images/fesh4 (1).jpg" class="img-fluid" alt="Mango Passion Smoothie">
+            </div>
+            <div class="card-content">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h3 class="mb-0">Mango Passion</h3>
+                    <span class="juice-kcal">140 kcal</span>
+                </div>
+                <p class="mb-3">Sweet Alphonso mango blended with zesty passion fruit.</p>
+                <button type="button" class="btn-custom orange-pink add-to-cart" data-name="Mango Passion" data-price="450">Add to Cart — Rs. 450</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 2: Berry Blast -->
+    <div class="col-md-4">
+        <div class="juice-card unique-juice-card card-berry">
+            <div class="juice-img-wrap">
+                <span class="juice-tag"><i class="fa-solid fa-heart text-danger"></i> Antioxidant</span>
+                <img src="assets/images/fesh5.jpg" class="img-fluid" alt="Berry Blast">
+            </div>
+            <div class="card-content">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h3 class="mb-0">Berry Blast</h3>
+                    <span class="juice-kcal">130 kcal</span>
+                </div>
+                <p class="mb-3">Antioxidant-rich strawberries and mixed berries chilled fresh.</p>
+                <button type="button" class="btn-custom pink-red add-to-cart" data-name="Berry Blast" data-price="480">Add to Cart — Rs. 480</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 3: Green Detox -->
+    <div class="col-md-4">
+        <div class="juice-card unique-juice-card card-detox">
+            <div class="juice-img-wrap">
+                <span class="juice-tag"><i class="fa-solid fa-leaf text-success"></i> Fresh Cleanse</span>
+                <img src="assets/images/fesh3.jpg" class="img-fluid" alt="Green Detox">
+            </div>
+            <div class="card-content">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                    <h3 class="mb-0">Green Detox</h3>
+                    <span class="juice-kcal">115 kcal</span>
+                </div>
+                <p class="mb-3">Spinach, green apple, cucumber, and fresh mint cleanse.</p>
+                <button type="button" class="btn-custom green-btn add-to-cart" data-name="Green Detox" data-price="420">Add to Cart — Rs. 420</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+                <div class="text-center mt-4">
+                    <a href="products.html" class="btn hero-btn">Explore Full Menu</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Center Content: Home End -->
+
+    <!-- Same Footer Start -->
+    <footer class="footer-section" id="Footer">
+        <div class="footer-wave" aria-hidden="true">
+            <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+                <path d="M0,32 C360,95 1080,-10 1440,55 L1440,0 L0,0 Z" fill="#ff7b29"></path>
+            </svg>
+        </div>
+
+        <div class="container pb-4">
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-4 col-md-12">
+                    <div class="footer-glass-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <a href="index.html" class="d-inline-flex align-items-center gap-2 text-decoration-none mb-3">
+                                <img src="assets/images/removelogo.png" alt="Fresh Juice Brand Logo" width="76" height="76">
+                                <span class="footer-brand-name">Fresh<span>Juice</span></span>
+                            </a>
+                            <p class="footer-glass-text mb-4">
+                                100% pure, organic, and cold-pressed fruit juices crafted daily with zero added sugar or preservatives.
+                            </p>
+                        </div>
+
+                        <div class="social-icons d-flex flex-wrap gap-2">
+                            <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://wa.me/923001234567" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-8 col-md-12">
+                    <div class="footer-light-panel h-100 d-flex flex-column justify-content-between">
+                        <div class="row gy-4">
+                            <div class="col-sm-4 col-6">
+                                <h4 class="footer-heading">Our Menu</h4>
+                                <ul class="footer-links">
+                                    <li><a href="products.html">Signature Blends</a></li>
+                                    <li><a href="products.html">Fruit Smoothies</a></li>
+                                    <li><a href="products.html">Detox Juices</a></li>
+                                    <li><a href="products.html">Immunity Shots</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="col-sm-4 col-6">
+                                <h4 class="footer-heading">Explore</h4>
+                                <ul class="footer-links">
+                                    <li><a href="index.html">Home</a></li>
+                                    <li><a href="products.html">Products</a></li>
+                                    <li><a href="about.html">About</a></li>
+                                    <li><a href="contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="col-sm-4 col-12">
+                                <h4 class="footer-heading">Visit &amp; Order</h4>
+                                <ul class="footer-contact">
+                                    <li><i class="fa-solid fa-location-dot"></i><span>Karachi, Pakistan</span></li>
+                                    <li><i class="fa-solid fa-phone"></i><span>+92 300 1234567</span></li>
+                                    <li><i class="fa-solid fa-envelope"></i><span>hello@freshjuice.pk</span></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 mt-4 pt-3">
+                            <p class="copyright mb-0">© 2026 FreshJuice Bar. All rights reserved.</p>
+                            <p class="copyright mb-0">Crafted by <span>Tasmeer Fareed</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Same Footer End -->
+
+    <!-- Cart Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerLabel">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title fw-bold" id="cartDrawerLabel">Your Juice Cart</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column justify-content-between">
+            <div id="cartItemsContainer">
+                <p class="text-muted text-center mt-4">Your cart is currently empty.</p>
+            </div>
+            <div class="border-top pt-3">
+                <div class="d-flex justify-content-between fw-bold mb-3">
+                    <span>Total:</span>
+                    <span id="cartTotal">Rs. 0</span>
+                </div>
+                <button type="button" id="placeOrderBtn" class="btn btn-success w-100 rounded-pill py-2 fw-semibold">Place Order</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/fresh.js"></script>
+</body>
+</html>

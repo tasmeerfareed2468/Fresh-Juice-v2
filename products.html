@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products — FreshJuice Bar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <!-- Same Header Start -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+                <img src="assets/images/removelogo.png" alt="Fresh Juice Logo" width="42" height="42">
+                <span>Fresh<span style="color:#ff9f1c;">Juice</span></span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-2">
+                        <button class="btn btn-warning rounded-pill px-3 fw-semibold position-relative" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer" aria-controls="cartDrawer">
+                            <i class="fa-solid fa-bag-shopping me-1"></i> Cart
+                            <span id="cartCount" class="badge rounded-pill bg-dark text-white ms-1 cart-badge">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Same Header End -->
+
+   <!-- Center Content: Products Start -->
+    <main class="py-5">
+        <div class="container">
+            <div class="section-title">
+                <span class="badge rounded-pill text-bg-warning px-3 py-2 mb-2">Freshly Cold-Pressed Daily</span>
+                <h1 class="signature display-5">Fresh Juices &amp; Smoothies</h1>
+                <p>Select your favorite cold-pressed juice or smoothie, choose bottle size, and add directly to your cart.</p>
+            </div>
+
+            <!-- Search & Category Filter Bar -->
+            <div class="row g-3 justify-content-center align-items-center mb-5">
+                <div class="col-md-4">
+    <div class="position-relative d-flex align-items-center">
+        <input type="text" id="productSearch" class="form-control rounded-pill ps-4 pe-5 py-2" placeholder="Search juice (e.g. Mango, Detox)...">
+        <button type="button" id="clearSearchBtn" class="btn btn-sm position-absolute end-0 me-2 text-secondary d-none" aria-label="Clear search" style="border: none; background: transparent;">
+            <i class="fa-solid fa-xmark fs-6"></i>
+        </button>
+    </div>
+</div>
+                <div class="col-md-auto d-flex justify-content-center flex-wrap gap-2">
+                    <button type="button" class="btn btn-dark rounded-pill px-4 filter-btn active" data-filter="all">All</button>
+                    <button type="button" class="btn btn-outline-dark rounded-pill px-4 filter-btn" data-filter="smoothie">Smoothies</button>
+                    <button type="button" class="btn btn-outline-dark rounded-pill px-4 filter-btn" data-filter="detox">Detox &amp; Citrus</button>
+                    <button type="button" class="btn btn-outline-dark rounded-pill px-4 filter-btn" data-filter="shots">Wellness Shots</button>
+                </div>
+            </div>
+
+            <!-- Main Products Grid -->
+            <div class="row g-4" id="productGrid">
+                <div class="col-lg-4 col-md-6 product-item" data-category="smoothie" data-name="mango passion">
+                    <div class="juice-card">
+                        <img src="assets/images/fesh4.jpg" class="img-fluid rounded-4" style="height:210px; object-fit:cover;" alt="Mango Passion">
+                        <div class="card-content">
+                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                <span class="badge bg-warning-subtle text-dark rounded-pill">Smoothie</span>
+                                <small class="text-muted fw-semibold">140 kcal</small>
+                            </div>
+                            <h3>Mango Passion</h3>
+                            <p class="mb-3">Ripe mango and passion fruit smoothie with a tropical kick and zero added sugar.</p>
+                            <select class="form-select form-select-sm rounded-3 mb-3 size-select">
+                                <option value="450" selected>300ml Bottle — Rs. 450</option>
+                                <option value="720">500ml Bottle — Rs. 720</option>
+                            </select>
+                            <button type="button" class="btn-custom orange-pink add-to-cart" data-base-name="Mango Passion" data-name="Mango Passion" data-price="450">Add to Cart — Rs. 450</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 product-item" data-category="smoothie" data-name="berry blast">
+                    <div class="juice-card">
+                        <img src="assets/images/Berry-Bliss-Smoothie-min.png" class="img-fluid rounded-4" style="height:210px; object-fit:cover;" alt="Berry Blast">
+                        <div class="card-content">
+                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                <span class="badge bg-danger-subtle text-dark rounded-pill">Antioxidant</span>
+                                <small class="text-muted fw-semibold">130 kcal</small>
+                            </div>
+                            <h3>Berry Blast</h3>
+                            <p class="mb-3">Fresh strawberries, blueberries, and smooth fruit blend rich in antioxidants.</p>
+                            <select class="form-select form-select-sm rounded-3 mb-3 size-select">
+                                <option value="480" selected>300ml Bottle — Rs. 480</option>
+                                <option value="760">500ml Bottle — Rs. 760</option>
+                            </select>
+                            <button type="button" class="btn-custom pink-red add-to-cart" data-base-name="Berry Blast" data-name="Berry Blast" data-price="480">Add to Cart — Rs. 480</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 product-item" data-category="detox" data-name="golden pineapple">
+                    <div class="juice-card">
+                        <img src="assets/images/Pineapple-Ginger-Juice.webp" class="img-fluid rounded-4" style="height:210px; object-fit:cover;" alt="Golden Pineapple">
+                        <div class="card-content">
+                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                <span class="badge bg-warning-subtle text-dark rounded-pill">Digestive</span>
+                                <small class="text-muted fw-semibold">115 kcal</small>
+                            </div>
+                            <h3>Golden Pineapple</h3>
+                            <p class="mb-3">Crisp pineapple cold-pressed with a zesty hint of fresh ginger root.</p>
+                            <select class="form-select form-select-sm rounded-3 mb-3 size-select">
+                                <option value="400" selected>300ml Bottle — Rs. 400</option>
+                                <option value="650">500ml Bottle — Rs. 650</option>
+                            </select>
+                            <button type="button" class="btn-custom yellow-orange add-to-cart" data-base-name="Golden Pineapple" data-name="Golden Pineapple" data-price="400">Add to Cart — Rs. 400</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 product-item" data-category="detox" data-name="green detox">
+                    <div class="juice-card">
+                        <img src="assets/images/fesh6.jpg" class="img-fluid rounded-4" style="height:210px; object-fit:cover;" alt="Green Detox">
+                        <div class="card-content">
+                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                <span class="badge bg-success-subtle text-dark rounded-pill">Detox</span>
+                                <small class="text-muted fw-semibold">95 kcal</small>
+                            </div>
+                            <h3>Green Detox</h3>
+                            <p class="mb-3">Cucumber, green apple, spinach, and fresh lemon for a clean daily reset.</p>
+                            <select class="form-select form-select-sm rounded-3 mb-3 size-select">
+                                <option value="420" selected>300ml Bottle — Rs. 420</option>
+                                <option value="680">500ml Bottle — Rs. 680</option>
+                            </select>
+                            <button type="button" class="btn-custom green-btn add-to-cart" data-base-name="Green Detox" data-name="Green Detox" data-price="420">Add to Cart — Rs. 420</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 product-item" data-category="detox" data-name="sunburst orange">
+                    <div class="juice-card">
+                        <img src="assets/images/sweet-sour-citrus-juice-ws.jpg" class="img-fluid rounded-4" style="height:210px; object-fit:cover;" alt="Sunburst Orange">
+                        <div class="card-content">
+                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                <span class="badge bg-warning-subtle text-dark rounded-pill">Vitamin C</span>
+                                <small class="text-muted fw-semibold">110 kcal</small>
+                            </div>
+                            <h3>Sunburst Orange</h3>
+                            <p class="mb-3">100% pure freshly squeezed oranges packed with natural Vitamin C.</p>
+                            <select class="form-select form-select-sm rounded-3 mb-3 size-select">
+                                <option value="380" selected>300ml Bottle — Rs. 380</option>
+                                <option value="620">500ml Bottle — Rs. 620</option>
+                            </select>
+                            <button type="button" class="btn-custom orange add-to-cart" data-base-name="Sunburst Orange" data-name="Sunburst Orange" data-price="380">Add to Cart — Rs. 380</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 product-item" data-category="shots" data-name="ginger immunity shot">
+                    <div class="juice-card">
+                        <img src="assets/images/papya.jpeg" class="img-fluid rounded-4" style="height:210px; object-fit:cover;" alt="Ginger Immunity Shot">
+                        <div class="card-content">
+                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                <span class="badge bg-info-subtle text-dark rounded-pill">Immunity Shot</span>
+                                <small class="text-muted fw-semibold">45 kcal</small>
+                            </div>
+                            <h3>Ginger &amp; Citrus Shot</h3>
+                            <p class="mb-3">Concentrated ginger, lemon, and cayenne shot for a quick morning boost.</p>
+                            <select class="form-select form-select-sm rounded-3 mb-3 size-select">
+                                <option value="250" selected>100ml Shot — Rs. 250</option>
+                                <option value="450">2 Shot Pack — Rs. 450</option>
+                            </select>
+                            <button type="button" class="btn-custom purple-pink add-to-cart" data-base-name="Ginger & Citrus Shot" data-name="Ginger & Citrus Shot" data-price="250">Add to Cart — Rs. 250</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Extra Section: Value Combo Packs -->
+            <div class="mt-5 pt-4">
+                <div class="section-title mb-4">
+                    <h2 class="signature display-6">Daily Value Packs</h2>
+                    <p>Save more when you bundle your favorite cold-pressed juices together.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="feature-card d-flex flex-column justify-content-between">
+                            <div>
+                                <span class="badge bg-success rounded-pill mb-2">Save 15%</span>
+                                <h3 class="fw-bold">Morning Energy Duo</h3>
+                                <p class="text-secondary mb-4">1× Sunburst Orange (300ml) + 1× Mango Passion (300ml) chilled fresh for breakfast.</p>
+                            </div>
+                            <button type="button" class="btn-custom orange-pink add-to-cart" data-name="Morning Energy Duo" data-price="700">Add Combo — Rs. 700</button>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="feature-card d-flex flex-column justify-content-between">
+                            <div>
+                                <span class="badge bg-warning text-dark rounded-pill mb-2">Best Seller</span>
+                                <h3 class="fw-bold">Cleanse &amp; Glow Trio</h3>
+                                <p class="text-secondary mb-4">1× Green Detox + 1× Golden Pineapple + 1× Berry Blast for all-day freshness.</p>
+                            </div>
+                            <button type="button" class="btn-custom green-btn add-to-cart" data-name="Cleanse & Glow Trio" data-price="1100">Add Combo — Rs. 1100</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Center Content: Products End -->
+    <!-- Same Footer Start -->
+    <footer class="footer-section" id="Footer">
+        <div class="footer-wave" aria-hidden="true">
+            <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+                <path d="M0,32 C360,95 1080,-10 1440,55 L1440,0 L0,0 Z" fill="#ff7b29"></path>
+            </svg>
+        </div>
+
+        <div class="container pb-4">
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-4 col-md-12">
+                    <div class="footer-glass-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <a href="index.html" class="d-inline-flex align-items-center gap-2 text-decoration-none mb-3">
+                                <img src="assets/images/removelogo.png" alt="Fresh Juice Brand Logo" width="76" height="76">
+                                <span class="footer-brand-name">Fresh<span>Juice</span></span>
+                            </a>
+                            <p class="footer-glass-text mb-4">
+                                100% pure, organic, and cold-pressed fruit juices crafted daily with zero added sugar or preservatives.
+                            </p>
+                        </div>
+
+                        <div class="social-icons d-flex flex-wrap gap-2">
+                            <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://wa.me/923001234567" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-8 col-md-12">
+                    <div class="footer-light-panel h-100 d-flex flex-column justify-content-between">
+                        <div class="row gy-4">
+                            <div class="col-sm-4 col-6">
+                                <h4 class="footer-heading">Our Menu</h4>
+                                <ul class="footer-links">
+                                    <li><a href="products.html">Signature Blends</a></li>
+                                    <li><a href="products.html">Fruit Smoothies</a></li>
+                                    <li><a href="products.html">Detox Juices</a></li>
+                                    <li><a href="products.html">Immunity Shots</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="col-sm-4 col-6">
+                                <h4 class="footer-heading">Explore</h4>
+                                <ul class="footer-links">
+                                    <li><a href="index.html">Home</a></li>
+                                    <li><a href="products.html">Products</a></li>
+                                    <li><a href="about.html">About</a></li>
+                                    <li><a href="contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="col-sm-4 col-12">
+                                <h4 class="footer-heading">Visit &amp; Order</h4>
+                                <ul class="footer-contact">
+                                    <li><i class="fa-solid fa-location-dot"></i><span>Karachi, Pakistan</span></li>
+                                    <li><i class="fa-solid fa-phone"></i><span>+92 300 1234567</span></li>
+                                    <li><i class="fa-solid fa-envelope"></i><span>hello@freshjuice.pk</span></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 mt-4 pt-3">
+                            <p class="copyright mb-0">© 2026 FreshJuice Bar. All rights reserved.</p>
+                            <p class="copyright mb-0">Crafted by <span>Tasmeer Fareed</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Same Footer End -->
+
+    <!-- Cart Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerLabel">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title fw-bold" id="cartDrawerLabel">Your Juice Cart</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column justify-content-between">
+            <div id="cartItemsContainer">
+                <p class="text-muted text-center mt-4">Your cart is currently empty.</p>
+            </div>
+            <div class="border-top pt-3">
+                <div class="d-flex justify-content-between fw-bold mb-3">
+                    <span>Total:</span>
+                    <span id="cartTotal">Rs. 0</span>
+                </div>
+                <button type="button" id="placeOrderBtn" class="btn btn-success w-100 rounded-pill py-2 fw-semibold">Place Order</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/fresh.js"></script>
+</body>
+</html>
